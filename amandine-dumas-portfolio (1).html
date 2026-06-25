@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amandine Dumas 🐾 · Sites WordPress & Communication — Entreprises du Sud</title>
+  <meta name="description" content="Freelance spécialisée en création de sites WordPress, visuels professionnels et stratégie de communication pour les entreprises du sud de la France.">
+  <meta property="og:title" content="Amandine Dumas · Sites WordPress & Communication">
+  <meta property="og:description" content="J'aide les entreprises du sud à attirer plus de clients grâce à une présence digitale claire et professionnelle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
+  <style>
+:root{--black:#1A1714;--dark-2:#231F1B;--off-white:#F5F0EB;--white:#FFFFFF;--terra:#C4856A;--terra-dark:#A8634F;--terra-vivid:#CF6A46;--terra-light:#EDD4C8;--yellow:#F5C842;--charcoal:#2D2A27;--gray-light:#E5DDD6;--gray-mid:#9A8F86}
+
+/* PAW PRINT (motif logo de la charte) */
+.brand-paw{display:inline-flex;flex-direction:column;align-items:center;gap:2px;margin-left:5px;vertical-align:middle;transform:translateY(-2px)}
+.paw-toes{display:flex;gap:3px;align-items:flex-end}
+.paw-toe{width:5px;height:6px;border-radius:50%;background:var(--yellow);display:block}
+.paw-toe:nth-child(2){width:6px;height:7px;margin-bottom:1px}
+.paw-palm{width:9px;height:7px;border-radius:50% 50% 42% 42%;background:var(--terra-vivid);display:block}
+
+/* Paw décoratif hero */
+.paw-deco{display:inline-flex;flex-direction:column;align-items:center;gap:1.5px}
+.paw-deco .paw-toes{gap:2px}
+.paw-deco .paw-toe{width:4px;height:5px}
+.paw-deco .paw-toe:nth-child(2){width:5px;height:6px;margin-bottom:1px}
+.paw-deco .paw-palm{width:7px;height:5px}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--off-white);color:var(--charcoal);overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{cursor:pointer;font-family:inherit}
+
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:200;height:64px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 5%;background:rgba(26,23,20,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+.nav-logo{font-family:'League Spartan',sans-serif;font-weight:800;font-size:1.1rem;color:#fff;letter-spacing:.01em;text-transform:uppercase}
+.nav-logo strong{color:var(--terra-vivid);font-weight:900}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;justify-content:center}
+.nav-links a{color:rgba(255,255,255,.45);font-size:.78rem;font-family:'League Spartan',sans-serif;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.42rem .85rem;border-radius:100px;transition:all .18s}
+.nav-end{display:flex;justify-content:flex-end}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.nav-cta{background:var(--terra-vivid)!important;color:#fff!important;font-weight:700;letter-spacing:.02em}
+.nav-cta:hover{background:var(--terra-dark)!important}
+
+/* HERO */
+#hero{min-height:100vh;background:var(--black);display:grid;grid-template-columns:5fr 3fr;align-items:center;padding:104px 5% 80px;gap:4rem;overflow:hidden;position:relative}
+.hero-glow{position:absolute;top:-80px;right:3%;width:480px;height:480px;background:radial-gradient(circle,rgba(196,133,106,.12) 0%,transparent 70%);pointer-events:none}
+
+/* GIANT WATERMARK */
+#hero::before{content:'COM.';position:absolute;font-family:'League Spartan',sans-serif;font-weight:900;font-size:24vw;color:rgba(207,106,70,.04);bottom:-2%;right:-3%;pointer-events:none;z-index:0;line-height:1;letter-spacing:-.06em;user-select:none}
+#hero>*{position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(245,200,66,.12);border:1px solid rgba(245,200,66,.32);color:var(--yellow);font-family:'League Spartan',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.38rem .95rem;border-radius:100px;margin-bottom:1.5rem}
+.bdot{width:7px;height:7px;border-radius:50%;background:var(--yellow);animation:bp 2.2s ease-in-out infinite}
+@keyframes bp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.28;transform:scale(.68)}}
+.hero-eyebrow{font-family:'League Spartan',sans-serif;font-size:.72rem;font-weight:600;color:rgba(255,255,255,.35);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.75rem}
+.hero-title{font-family:'League Spartan',sans-serif;font-weight:900;font-size:clamp(3rem,6.5vw,6.5rem);line-height:.95;letter-spacing:-.03em;color:#fff;margin-bottom:1.2rem}
+.hero-title .terra{color:var(--terra-vivid)}
+.hero-title em{font-style:normal;color:rgba(255,255,255,.28);display:block;margin-top:.15em}
+.hero-sub{font-size:clamp(.94rem,1.25vw,1.08rem);color:rgba(255,255,255,.52);font-weight:300;line-height:1.78;max-width:460px;margin-bottom:2.2rem}
+.hero-sub strong{color:rgba(255,255,255,.8);font-weight:500}
+.hero-for{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;color:rgba(255,255,255,.35);margin-bottom:2rem;flex-wrap:wrap}
+.hero-for-tag{background:rgba(245,200,66,.08);border:1px solid rgba(245,200,66,.2);color:rgba(255,255,255,.65);padding:.25rem .7rem;border-radius:100px;font-family:'League Spartan',sans-serif;font-size:.7rem;font-weight:600;letter-spacing:.04em}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;font-family:'League Spartan',sans-serif;font-weight:700;font-size:.85rem;letter-spacing:.02em;text-transform:uppercase;padding:.8rem 1.8rem;border-radius:100px;transition:all .2s;border:none;cursor:pointer}
+.btn-p{background:var(--terra);color:#fff}
+.btn-p:hover{background:var(--terra-dark);transform:translateY(-1px)}
+.btn-o{background:transparent;color:rgba(255,255,255,.72);border:1.5px solid rgba(255,255,255,.2)}
+.btn-o:hover{border-color:rgba(255,255,255,.5);color:#fff}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* TICKER */
+#ticker{background:var(--yellow);padding:.92rem 0;overflow:hidden;user-select:none}
+.tick-wrap{display:flex;width:max-content;animation:tick 38s linear infinite}
+.tick-wrap:hover{animation-play-state:paused}
+.ti{display:flex;align-items:center;gap:.8rem;padding:0 1.8rem;font-family:'League Spartan',sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--charcoal);white-space:nowrap}
+.ts{width:5px;height:5px;background:rgba(0,0,0,.28);border-radius:50%;flex-shrink:0}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* KPI SECTION */
+#kpis{background:var(--dark-2);padding:80px 5%}
+.kpis-hdr{margin-bottom:2.8rem}
+.ey{font-family:'League Spartan',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-vivid);margin-bottom:.85rem;display:block}
+.ey-y{color:var(--yellow)}
+.ey-m{color:var(--gray-mid)}
+.kpis-hdr h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(1.8rem,2.8vw,2.6rem);letter-spacing:-.01em;color:#fff}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.07)}
+.kg{background:var(--dark-2);padding:2rem 1.9rem;position:relative;overflow:hidden;transition:background .22s}
+.kg:hover{background:rgba(255,255,255,.05)}
+.kg.hl{background:var(--terra-vivid)}
+.kg.hl:hover{background:var(--terra-dark);background:var(--terra-dark)}
+.kg-ico{font-size:1.05rem;margin-bottom:.55rem;opacity:.75}
+.kg-n{font-family:'League Spartan',sans-serif;font-weight:900;font-size:clamp(2.2rem,3.2vw,3.6rem);letter-spacing:-.02em;line-height:1;color:var(--yellow);margin-bottom:.3rem}
+.kg.hl .kg-n{color:#fff}
+.kg-l{font-size:.8rem;color:rgba(255,255,255,.42);line-height:1.5}
+.kg.hl .kg-l{color:rgba(255,255,255,.82)}
+.kg-src{position:absolute;bottom:.7rem;right:.9rem;font-size:.62rem;color:rgba(255,255,255,.16);font-family:'League Spartan',sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.kg.hl .kg-src{color:rgba(255,255,255,.32)}
+
+/* CTA BANNER */
+.cta-banner{background:var(--off-white);border-top:1px solid var(--gray-light);border-bottom:1px solid var(--gray-light);padding:2rem 5%;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.cta-banner.dark{background:var(--black);border-color:rgba(255,255,255,.08)}
+.cta-banner p{font-family:'League Spartan',sans-serif;font-size:1rem;font-weight:600;letter-spacing:-.02em;color:var(--charcoal)}
+.cta-banner.dark p{color:rgba(255,255,255,.8)}
+.cta-banner small{font-size:.8rem;color:var(--gray-mid);font-weight:300}
+.cta-banner.dark small{color:rgba(255,255,255,.35)}
+.cta-mail{display:inline-flex;align-items:center;gap:.5rem;background:var(--terra-vivid);color:#fff;font-family:'League Spartan',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.03em;text-transform:uppercase;padding:.75rem 1.6rem;border-radius:100px;transition:all .2s;white-space:nowrap}
+.cta-mail:hover{background:var(--terra-dark);transform:translateY(-2px)}
+.cta-mail.ghost{background:transparent;color:var(--terra);border:1.5px solid var(--terra)}
+.cta-mail.ghost:hover{background:var(--terra);color:#fff}
+
+/* ABOUT */
+#about{background:var(--white);display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start;padding:96px 5%}
+.ab-wrap{position:relative}
+.ab-photo{width:100%;aspect-ratio:4/5;background:linear-gradient(150deg,#E8DDD5,#D4C5BA);border-radius:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.ab-photo img{width:100%;height:100%;object-fit:cover}
+.ab-ph{display:flex;flex-direction:column;align-items:center;gap:.5rem;color:var(--gray-mid);font-size:.78rem;font-family:'League Spartan',sans-serif;text-align:center;padding:2rem}
+.ab-ph span:first-child{font-size:2.2rem}
+.ab-float{position:absolute;bottom:-18px;right:-18px;background:var(--black);color:#fff;padding:1rem 1.3rem;border-radius:0;min-width:140px;box-shadow:0 16px 40px rgba(26,23,20,.45)}
+.af-n{font-family:'League Spartan',sans-serif;font-size:1.9rem;font-weight:700;color:var(--yellow);line-height:1}
+.af-l{font-size:.7rem;color:rgba(255,255,255,.48);margin-top:.22rem}
+.ab-text h2{font-family:'League Spartan',sans-serif;font-weight:900;font-size:clamp(2rem,3vw,2.8rem);letter-spacing:-.01em;margin-bottom:1.3rem;line-height:1}
+.ab-text p{font-size:.97rem;line-height:1.82;color:#616161;margin-bottom:.88rem}
+.ab-text p.story-opener{font-size:1.08rem;font-weight:500;color:var(--charcoal);line-height:1.7}
+.ab-for{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.4rem;padding-top:1.4rem;border-top:1px solid var(--gray-light)}
+.ab-for-label{font-family:'League Spartan',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-vivid);width:100%;margin-bottom:.4rem}
+.ab-for-tag{background:rgba(207,106,70,.08);color:var(--terra-vivid);font-size:.78rem;font-weight:600;padding:.3rem .8rem;border-radius:100px;border:1px solid rgba(207,106,70,.22);font-family:'League Spartan',sans-serif;letter-spacing:.02em}
+.tags{display:flex;flex-wrap:wrap;gap:.38rem;margin-top:1.3rem}
+.tag{background:var(--off-white);color:var(--charcoal);font-size:.78rem;font-weight:500;padding:.27rem .72rem;border-radius:100px;border:1px solid var(--gray-light)}
+
+/* BRANDS */
+#brands{background:var(--off-white);padding:52px 5%;border-top:1px solid var(--gray-light);border-bottom:1px solid var(--gray-light)}
+.brands-lbl{font-family:'League Spartan',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray-mid);margin-bottom:1.5rem}
+.brands-row{display:flex;align-items:center;gap:0;overflow:hidden}
+.br-i{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.3rem .8rem;border-right:1px solid var(--gray-light);gap:.35rem;opacity:.5;transition:opacity .2s}
+.br-i:last-child{border-right:none}
+.br-i:hover{opacity:1}
+.br-n{font-family:'League Spartan',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:-.02em;color:var(--charcoal)}
+.br-r{font-size:.67rem;color:var(--gray-mid);letter-spacing:.04em;text-transform:uppercase}
+
+/* SERVICES */
+#services{background:var(--white);padding:96px 5%}
+.svc-hdr{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:2.8rem;flex-wrap:wrap;gap:1.5rem}
+.svc-hdr h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(1.9rem,2.8vw,2.6rem);letter-spacing:-.01em}
+.svc-hdr p{max-width:270px;font-size:.87rem;line-height:1.65;color:var(--gray-mid)}
+.svc-grid{display:flex;flex-direction:column;gap:0;background:transparent;border:none}
+.svc-card{background:transparent;padding:3.5rem 0 3.5rem 100px;position:relative;overflow:visible;border-top:1.5px solid var(--gray-light);transition:none;max-width:820px}
+.svc-card:last-child{border-bottom:1.5px solid var(--gray-light)}
+.svc-card:hover{background:rgba(207,106,70,.02)}
+.svc-ico{display:none}
+.svc-card h3{font-family:'League Spartan',sans-serif;font-weight:900;font-size:1.4rem;letter-spacing:-.01em;margin-bottom:.8rem;line-height:1.1}
+.svc-card>p{font-size:.86rem;line-height:1.68;color:var(--gray-mid);margin-bottom:1.2rem}
+.svc-list{list-style:none;margin-bottom:1.2rem}
+.svc-list li{display:flex;align-items:flex-start;gap:.5rem;font-size:.83rem;color:var(--charcoal);padding:.28rem 0;line-height:1.4}
+.svc-list li::before{content:'→';color:var(--terra-vivid);font-size:.76rem;flex-shrink:0;margin-top:.12rem}
+.svc-price{font-family:'League Spartan',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--terra-vivid);padding-top:.5rem;margin-top:.8rem}
+.svc-num{position:absolute;top:3rem;left:0;font-family:'League Spartan',sans-serif;font-size:5.5rem;font-weight:900;letter-spacing:-.05em;color:rgba(207,106,70,.08);line-height:1;pointer-events:none}
+
+
+/* PRICING EDITORIAL */
+#pricing{background:var(--off-white);background-image:radial-gradient(circle,rgba(196,133,106,.07) 1px,transparent 1px);background-size:28px 28px;padding:96px 5%}
+.pr-intro{margin-bottom:3.5rem}
+.pr-intro h2{font-family:'League Spartan',sans-serif;font-weight:900;font-size:clamp(2.2rem,4vw,4rem);letter-spacing:-.02em;line-height:.95;margin-bottom:.6rem}
+.pr-intro p{font-size:.9rem;color:var(--gray-mid);max-width:400px}
+.pr-list{max-width:800px;margin-bottom:3.5rem}
+.pr-line{display:flex;justify-content:space-between;align-items:center;padding:1.8rem 0;border-top:1.5px solid var(--gray-light);gap:2rem}
+.pr-line:last-child{border-bottom:1.5px solid var(--gray-light)}
+.pr-line-left{flex:1}
+.pr-line-name{font-family:'League Spartan',sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:.01em;color:var(--charcoal);margin-bottom:.3rem}
+.pr-line-desc{font-size:.82rem;color:var(--gray-mid);line-height:1.5}
+.pr-line-price{font-family:'League Spartan',sans-serif;font-size:.7rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--gray-mid);text-align:right;white-space:nowrap;flex-shrink:0;line-height:1.6}
+.pr-line-price strong{display:block;font-size:1.8rem;font-weight:900;color:var(--terra-vivid);letter-spacing:-.03em;line-height:1}
+.pr-line-price strong em{font-style:normal;font-size:.85em}
+.pr-foot{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding-top:2.5rem;border-top:1.5px solid var(--gray-light)}
+.pr-foot p{font-size:.9rem;color:var(--gray-mid);line-height:1.7;max-width:460px}
+
+/* PROCESS */
+#process{background:var(--black);padding:96px 5%}
+.proc-hdr{margin-bottom:4rem}
+.proc-hdr h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(1.9rem,2.8vw,2.6rem);letter-spacing:-.01em;color:#fff}
+.proc-steps{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.proc-steps::before{content:'';position:absolute;top:21px;left:0;right:0;height:1px;background:rgba(255,255,255,.1)}
+.proc-step{padding-right:1.4rem}
+.proc-num{width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-family:'League Spartan',sans-serif;font-size:.73rem;font-weight:600;color:rgba(255,255,255,.4);background:var(--black);position:relative;z-index:2;margin-bottom:1.3rem;transition:all .25s}
+.proc-step:hover .proc-num{border-color:var(--terra-vivid);color:#fff;background:var(--terra-vivid)}
+.proc-step h4{font-family:'League Spartan',sans-serif;font-size:.88rem;font-weight:600;color:#fff;margin-bottom:.4rem}
+.proc-step p{font-size:.77rem;line-height:1.65;color:rgba(255,255,255,.34)}
+
+/* PORTFOLIO */
+#portfolio{background:var(--off-white);padding:96px 5%}
+.pf-hdr{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:2.8rem;flex-wrap:wrap;gap:1rem}
+.pf-hdr h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(1.9rem,2.8vw,2.6rem);letter-spacing:-.01em}
+.pf-hdr p{font-size:.85rem;color:var(--gray-mid);max-width:240px;line-height:1.6}
+.pf-filters{display:flex;gap:.42rem;flex-wrap:wrap;margin-top:1.3rem}
+.pf-filter{background:transparent;border:1.5px solid var(--gray-light);color:var(--gray-mid);font-family:'League Spartan',sans-serif;font-size:.74rem;font-weight:600;letter-spacing:.02em;padding:.4rem .9rem;border-radius:100px;cursor:pointer;transition:all .2s}
+.pf-filter:hover{border-color:var(--terra);color:var(--terra)}
+.pf-filter.active{background:var(--terra);border-color:var(--terra);color:#fff}
+.pf-count{font-size:.76rem;color:var(--gray-mid);margin-top:.5rem;font-family:'League Spartan',sans-serif}
+.pf-count span{color:var(--terra);font-weight:600}
+.pf-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.pf-card{background:var(--white);border-radius:2px;overflow:hidden;display:flex;flex-direction:column}
+.pf-card.full{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;border-radius:2px}
+.pf-card.pf-hidden{display:none!important}
+
+/* VISUALS */
+.pf-vis{position:relative;overflow:hidden;flex-shrink:0}
+.pf-card.full .pf-vis{min-height:280px}
+.pf-card:not(.full) .pf-vis{height:200px}
+.v-li{background:linear-gradient(135deg,#0A1628 0%,#0D2850 55%,#0A3880 100%)}
+.v-em{background:linear-gradient(180deg,#181818 0%,#2a2a2a 100%)}
+.v-wg{background:linear-gradient(135deg,#162a1e 0%,#254a36 100%)}
+.v-wb{background:linear-gradient(135deg,#161e2a 0%,#263852 100%)}
+.v-so{background:linear-gradient(135deg,#221408 0%,#3a220e 100%)}
+.v-di{background:linear-gradient(135deg,#08081a 0%,#14143a 60%,#081428 100%)}
+.v-nv{background:linear-gradient(135deg,#1a0a08 0%,#3a1808 50%,#2a0c04 100%)}
+
+/* LinkedIn mockup */
+.ml{padding:1.4rem}
+.ml-top{display:flex;align-items:center;gap:.65rem;margin-bottom:1.1rem}
+.ml-logo{width:30px;height:30px;background:rgba(255,255,255,.14);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:'League Spartan',sans-serif;font-size:.6rem;font-weight:700;color:#fff}
+.ml-name{font-family:'League Spartan',sans-serif;font-weight:700;font-size:.78rem;color:rgba(255,255,255,.88)}
+.ml-sub{font-size:.62rem;color:rgba(255,255,255,.38)}
+.ml-content{background:rgba(255,255,255,.07);border-radius:4px;padding:.9rem;border:1px solid rgba(255,255,255,.08)}
+.ml-h{font-family:'League Spartan',sans-serif;font-size:.8rem;font-weight:700;color:#fff;margin-bottom:.3rem;line-height:1.3}
+.ml-b{font-size:.65rem;color:rgba(255,255,255,.42);line-height:1.5;margin-bottom:.75rem}
+.ml-cta{display:inline-block;background:var(--yellow);color:#000;font-family:'League Spartan',sans-serif;font-size:.62rem;font-weight:700;padding:.28rem .72rem;border-radius:100px}
+.ml-kpis{display:flex;gap:1.4rem;margin-top:.9rem}
+.ml-kpi{font-size:.62rem;color:rgba(255,255,255,.48)}
+.ml-kpi strong{display:block;font-family:'League Spartan',sans-serif;font-size:.78rem;color:var(--yellow);font-weight:700}
+
+/* Email mockup */
+.me{padding:1.1rem}
+.me-hdr{height:30px;background:var(--terra);border-radius:3px 3px 0 0;display:flex;align-items:center;padding:0 .9rem}
+.me-logo{font-family:'League Spartan',sans-serif;font-weight:700;font-size:.7rem;color:#fff}
+.me-body{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08);border-top:none;border-radius:0 0 3px 3px;padding:.9rem}
+.me-subj{font-family:'League Spartan',sans-serif;font-size:.72rem;font-weight:700;color:rgba(255,255,255,.78);margin-bottom:.45rem}
+.me-line{height:6px;background:rgba(255,255,255,.11);border-radius:3px;margin-bottom:.38rem}
+.me-kpis{display:flex;gap:.9rem;margin-top:.75rem}
+.me-kpi strong{display:block;font-family:'League Spartan',sans-serif;font-weight:700;font-size:.9rem;color:var(--yellow)}
+.me-kpi span{font-size:.6rem;color:rgba(255,255,255,.38)}
+
+/* Browser mockup */
+.mbr{display:flex;flex-direction:column;height:100%}
+.mbr-bar{height:27px;background:rgba(255,255,255,.08);display:flex;align-items:center;gap:.38rem;padding:0 .75rem;flex-shrink:0}
+.mbr-dot{width:7px;height:7px;border-radius:50%}
+.mbr-url{flex:1;height:13px;background:rgba(255,255,255,.09);border-radius:100px;margin-left:.38rem}
+.mbr-body{flex:1;padding:1.1rem;display:flex;flex-direction:column;gap:.5rem}
+.mbr-nav{display:flex;gap:.38rem}
+.mbr-ni{height:7px;width:38px;border-radius:3px;background:rgba(255,255,255,.14)}
+.mbr-hero{height:46px;border-radius:4px}
+.mbr-h{height:9px;border-radius:3px;background:rgba(255,255,255,.24)}
+.mbr-p{height:5px;border-radius:3px;background:rgba(255,255,255,.1)}
+.mbr-p.w70{width:70%}
+.mbr-btn{height:16px;width:75px;border-radius:100px;margin-top:.28rem}
+
+/* Social grid */
+.mso{padding:1rem;display:flex;flex-direction:column;gap:.45rem}
+.mso-top{display:flex;align-items:center;gap:.55rem;margin-bottom:.25rem}
+.mso-av{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.18)}
+.mso-name{font-family:'League Spartan',sans-serif;font-size:.7rem;font-weight:600;color:rgba(255,255,255,.78)}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.ig-cell{aspect-ratio:1;border-radius:2px}
+
+/* Result overlay */
+.pf-ro{position:absolute;bottom:0;right:0;background:rgba(26,23,20,.9);backdrop-filter:blur(8px);padding:.75rem 1rem;border-radius:0}
+.pf-ro-n{font-family:'League Spartan',sans-serif;font-weight:900;font-size:1.6rem;letter-spacing:-.01em;color:var(--yellow);line-height:1}
+.pf-ro-l{font-size:.62rem;color:rgba(255,255,255,.48);margin-top:.12rem;line-height:1.3}
+
+/* Card body */
+.pf-body{padding:1.6rem;flex:1;display:flex;flex-direction:column}
+.pf-cat{display:inline-flex;align-items:center;gap:.32rem;font-family:'League Spartan',sans-serif;font-size:.65rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--gray-mid);margin-bottom:.45rem}
+.pf-cat::before{content:'';width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.pf-cat.marketing::before{background:var(--terra)}
+.pf-cat.web::before{background:#2563BD}
+.pf-cat.branding::before{background:#8B5E3C}
+.pf-client{font-family:'League Spartan',sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-vivid);margin-bottom:.48rem}
+.pf-title{font-family:'League Spartan',sans-serif;font-weight:700;font-size:.98rem;letter-spacing:.01em;line-height:1.25;margin-bottom:.55rem;color:var(--charcoal)}
+.pf-desc{font-size:.82rem;line-height:1.7;color:var(--gray-mid)}
+
+/* Case study narrative */
+.case-study{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--gray-light)}
+.cs-row{display:grid;grid-template-columns:auto 1fr;gap:.5rem .8rem;margin-bottom:.55rem;align-items:baseline}
+.cs-label{font-family:'League Spartan',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-vivid);white-space:nowrap;padding-top:.05rem}
+.cs-text{font-size:.81rem;line-height:1.6;color:var(--charcoal)}
+
+/* Growth bar chart */
+.growth-bars{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--gray-light)}
+.gb-title{font-family:'League Spartan',sans-serif;font-size:.66rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gray-mid);margin-bottom:.7rem}
+.gb-row{display:grid;grid-template-columns:80px 1fr auto;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.gb-label{font-size:.72rem;color:var(--gray-mid)}
+.gb-bar-wrap{background:var(--gray-light);border-radius:100px;height:8px;overflow:hidden;position:relative}
+.gb-bar{height:100%;border-radius:100px;background:var(--gray-mid);position:relative}
+.gb-bar.after{background:var(--terra)}
+.gb-val{font-family:'League Spartan',sans-serif;font-size:.72rem;font-weight:600;color:var(--charcoal);white-space:nowrap}
+.gb-val.up{color:var(--terra-vivid);font-weight:700}
+.gb-note{font-size:.7rem;color:var(--gray-mid);font-style:italic;margin-top:.4rem}
+
+/* 📸 IMAGE HINT */
+.img-hint{background:rgba(245,200,66,.08);border:1px dashed rgba(245,200,66,.4);border-radius:4px;padding:.5rem .75rem;margin-top:.6rem;font-size:.7rem;color:rgba(0,0,0,.5);font-style:italic}
+
+.pf-kpis{display:flex;gap:1.2rem;margin-top:1.15rem;padding-top:1.15rem;border-top:1px solid var(--gray-light);flex-wrap:wrap}
+.pk-n{font-family:'League Spartan',sans-serif;font-weight:800;font-size:1.4rem;letter-spacing:-.01em;color:var(--terra-vivid);line-height:1}
+.pk-l{font-size:.68rem;color:var(--gray-mid);line-height:1.3;margin-top:.1rem}
+.pf-card.full .pf-body{padding:2rem;justify-content:center}
+.pf-card.full .pf-title{font-size:1.4rem;margin-bottom:.65rem;font-weight:800}
+.pf-card.full .pf-kpis{gap:1.8rem}
+.pf-card.full .pk-n{font-size:2rem;font-weight:900}
+.pf-quote{font-size:.8rem;font-style:italic;color:var(--gray-mid);line-height:1.65;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--gray-light)}
+
+/* TESTIMONIALS */
+#testimonials{background:var(--white);padding:96px 5%}
+.testi-hdr{text-align:center;margin-bottom:3rem}
+.testi-hdr h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(1.9rem,2.8vw,2.6rem);letter-spacing:-.01em;margin-bottom:.5rem}
+.testi-hdr p{font-size:.9rem;color:var(--gray-mid)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.testi-card{background:var(--off-white);border-radius:0;padding:1.8rem;display:flex;flex-direction:column;gap:1rem;border:1.5px solid var(--gray-light);transition:border-color .2s,box-shadow .2s}
+.testi-card:hover{border-color:var(--terra-light);box-shadow:0 4px 20px rgba(196,133,106,.1)}
+.testi-card.featured{background:var(--black);border-color:var(--black)}
+.testi-stars{color:var(--yellow);font-size:.95rem;letter-spacing:.12em}
+.testi-q{font-size:.88rem;line-height:1.72;color:var(--charcoal);font-style:italic;flex:1}
+.testi-card.featured .testi-q{color:rgba(255,255,255,.75)}
+.testi-q::before{content:'\201C'}
+.testi-q::after{content:'\201D'}
+.testi-who{display:flex;align-items:center;gap:.75rem;margin-top:.5rem}
+.testi-av{width:36px;height:36px;border-radius:50%;background:var(--terra-light);display:flex;align-items:center;justify-content:center;font-family:'League Spartan',sans-serif;font-size:.75rem;font-weight:700;color:var(--terra);flex-shrink:0}
+.testi-name{font-family:'League Spartan',sans-serif;font-weight:600;font-size:.82rem;color:var(--charcoal)}
+.testi-card.featured .testi-name{color:#fff}
+.testi-role{font-size:.73rem;color:var(--gray-mid)}
+.testi-card.featured .testi-role{color:rgba(255,255,255,.4)}
+.testi-replace{background:rgba(245,200,66,.1);border:1px dashed rgba(245,200,66,.5);border-radius:4px;padding:.3rem .6rem;font-size:.65rem;color:rgba(0,0,0,.4);font-style:italic;margin-top:.3rem;display:inline-block}
+
+/* PRICING */
+#pricing{background:var(--off-white);padding:96px 5%}
+
+
+
+
+
+.pr-card.feat{background:var(--black)}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FAQ */
+#faq{background:var(--off-white);padding:78px 5%}
+.faq-wrap{max-width:630px;margin:0 auto}
+.faq-hdr{text-align:center;margin-bottom:2.5rem}
+.faq-hdr h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(1.7rem,2.4vw,2.2rem);letter-spacing:-.01em}
+.faq-item{border-bottom:1px solid var(--gray-light)}
+.faq-q{width:100%;background:none;border:none;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0;gap:1rem;text-align:left;font-family:'League Spartan',sans-serif;font-size:.88rem;font-weight:700;letter-spacing:.01em;color:var(--charcoal)}
+.faq-ico{flex-shrink:0;width:23px;height:23px;border-radius:50%;border:1.5px solid var(--gray-light);display:flex;align-items:center;justify-content:center;color:var(--terra-vivid);font-size:1rem;line-height:1;transition:all .22s}
+.faq-item.open .faq-ico{background:var(--terra-vivid);color:#fff;border-color:var(--terra-vivid);transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.open .faq-a{max-height:220px}
+.faq-a p{padding-bottom:1.1rem;font-size:.86rem;line-height:1.75;color:var(--gray-mid)}
+
+/* CONTACT */
+#contact{background:var(--black);padding:80px 5%;text-align:center}
+.ct-inner{max-width:600px;margin:0 auto}
+.ct-inner h2{font-family:'League Spartan',sans-serif;font-weight:900;font-size:clamp(2rem,3vw,3.2rem);letter-spacing:-.01em;color:#fff;margin-bottom:.9rem}
+.ct-inner>p{font-size:.97rem;color:rgba(255,255,255,.46);line-height:1.8;margin-bottom:2.2rem}
+.ct-mail-main{display:inline-flex;align-items:center;gap:.6rem;background:var(--terra-vivid);color:#fff;font-family:'League Spartan',sans-serif;font-weight:800;font-size:1rem;letter-spacing:.03em;text-transform:uppercase;padding:1.1rem 2.5rem;border-radius:100px;transition:all .2s;margin-bottom:1rem}
+.ct-mail-main:hover{background:var(--terra-dark);transform:translateY(-2px)}
+.ct-sub{font-size:.82rem;color:rgba(255,255,255,.28);margin-bottom:2.5rem}
+.ct-links{display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap}
+.ct-link{display:flex;align-items:center;gap:.6rem;color:rgba(255,255,255,.5);font-size:.86rem;transition:color .18s}
+.ct-link:hover{color:var(--terra)}
+.ct-ico{width:32px;height:32px;background:rgba(255,255,255,.07);border-radius:0;display:flex;align-items:center;justify-content:center;font-size:.78rem;flex-shrink:0}
+
+/* FOOTER */
+footer{background:var(--black);border-top:1px solid rgba(255,255,255,.08);padding:1.6rem 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.ft-brand{font-family:'League Spartan',sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.3)}
+.ft-brand span{color:var(--terra)}
+footer small{font-size:.72rem;color:rgba(255,255,255,.18)}
+.ft-links{display:flex;gap:1.3rem}
+.ft-links a{font-size:.75rem;color:rgba(255,255,255,.28);transition:color .18s}
+.ft-links a:hover{color:var(--terra)}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .55s ease,transform .55s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  #hero{grid-template-columns:1fr}
+  .hero-feat{display:none}
+  #about{grid-template-columns:1fr;gap:48px}
+  .svc-grid{grid-template-columns:1fr}
+  .proc-steps{grid-template-columns:1fr 1fr;gap:2rem}
+  .proc-steps::before{display:none}
+  .pf-grid{grid-template-columns:1fr}
+  .pf-card.full{grid-template-columns:1fr}
+  .kpi-grid{grid-template-columns:repeat(2,1fr)}
+  .pr-grid{grid-template-columns:1fr;max-width:390px}
+  .testi-grid{grid-template-columns:1fr}
+  .ai-inner{grid-template-columns:1fr}
+  .ai-tools-grid{grid-template-columns:1fr 1fr}
+  .brands-row{flex-wrap:wrap}
+  .br-i{flex:0 0 33.3%}
+  .nav-links{display:none}
+  #nav{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  #hero,#about,#process,#contact,#kpis,#portfolio{padding:68px 4%}
+  .proc-steps{grid-template-columns:1fr}
+  footer{flex-direction:column;text-align:center}
+  .hero-actions{flex-direction:column;align-items:flex-start}
+  .kpi-grid{grid-template-columns:1fr 1fr}
+  .cta-banner{flex-direction:column;align-items:flex-start}
+  .testi-grid{grid-template-columns:1fr}
+}
+  
+/* ===== SCROLL PROGRESS BAR ===== */
+#scroll-bar{position:fixed;top:0;left:0;z-index:500;height:3px;width:0%;background:linear-gradient(90deg,var(--terra-vivid),var(--yellow));border-radius:0 2px 2px 0;transition:width .08s linear;pointer-events:none}
+
+/* ===== GRADIENT TEXT ===== */
+.grad-text{background:linear-gradient(100deg,var(--terra-vivid) 0%,#E8894F 40%,var(--yellow) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* ===== GLASSMORPHISM HERO CARDS ===== */
+.hs{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.13)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important}
+
+/* ===== RADIAL GLOW on dark sections ===== */
+#kpis,#process,#contact,#ai-tools{position:relative;overflow:hidden}
+#kpis::before{content:'';position:absolute;top:-20%;right:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(207,106,70,.08) 0%,transparent 65%);pointer-events:none;z-index:0}
+#process::before{content:'';position:absolute;bottom:-10%;left:-5%;width:400px;height:400px;background:radial-gradient(circle,rgba(245,200,66,.06) 0%,transparent 65%);pointer-events:none;z-index:0}
+#contact::before{content:'';position:absolute;top:0;right:0;width:600px;height:600px;background:radial-gradient(circle,rgba(207,106,70,.1) 0%,transparent 60%);pointer-events:none;z-index:0}
+#kpis>*,#process>*,#contact>*,#ai-tools>*{position:relative;z-index:1}
+
+/* ===== DOT GRID on off-white sections ===== */
+#services,#portfolio,#pricing{background-image:radial-gradient(circle,rgba(196,133,106,.1) 1px,transparent 1px);background-size:28px 28px;background-color:var(--off-white)}
+#services{background-color:var(--white);background-image:radial-gradient(circle,rgba(196,133,106,.07) 1px,transparent 1px);background-size:28px 28px}
+
+/* ===== CARD HOVER LIFT ===== */
+.pf-card:not(.full){transition:transform .25s ease,box-shadow .25s ease,background .2s}
+.pf-card:not(.full):hover{transform:translateY(-8px);box-shadow:0 24px 56px rgba(0,0,0,.13)}
+.testi-card{transition:transform .22s ease,border-color .22s,box-shadow .22s}
+.testi-card:not(.featured):hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(0,0,0,.09);border-color:var(--terra-light)}
+
+/* ===== FLOATING CTA ===== */
+#float-cta{position:fixed;bottom:1.8rem;right:1.8rem;z-index:150;display:flex;align-items:center;gap:.45rem;background:var(--black);color:var(--yellow);border:1.5px solid rgba(245,200,66,.3);font-family:'League Spartan',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:.62rem 1.2rem;border-radius:100px;box-shadow:0 8px 28px rgba(0,0,0,.3);opacity:0;transform:translateY(12px) scale(.95);transition:all .3s ease;pointer-events:none;text-decoration:none}
+#float-cta.show{opacity:1;transform:translateY(0) scale(1);pointer-events:all}
+#float-cta:hover{background:var(--terra-vivid);color:#fff;border-color:transparent;transform:translateY(-2px) scale(1.02);box-shadow:0 12px 36px rgba(207,106,70,.4)}
+
+/* ===== BRANDS MARQUEE ===== */
+.brands-overflow{overflow:hidden;position:relative}
+.brands-overflow::before,.brands-overflow::after{content:'';position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
+.brands-overflow::before{left:0;background:linear-gradient(to right,var(--off-white),transparent)}
+.brands-overflow::after{right:0;background:linear-gradient(to left,var(--off-white),transparent)}
+.brands-track{display:flex;gap:0;width:max-content;animation:brandroll 22s linear infinite}
+.brands-track:hover{animation-play-state:paused}
+@keyframes brandroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ===== COUNT UP ===== */
+.kg-n.counting{animation:countpop .4s cubic-bezier(.34,1.56,.64,1) forwards}
+@keyframes countpop{0%{transform:scale(.85);opacity:.4}100%{transform:scale(1);opacity:1}}
+
+/* ===== KPI GRID z-index fix ===== */
+
+.kg.hl{grid-row:span 2}
+.kg.hl .kg-n{font-size:clamp(3rem,4.5vw,5rem)}
+.kpi-grid{grid-template-rows:auto auto}
+
+.kpi-grid{position:relative;z-index:1}
+
+/* ===== PROC NUM z-index ===== */
+.proc-num{background:var(--black)!important}
+</style>
+</head>
+<body>
+<div id="scroll-bar" aria-hidden="true"></div>
+
+<a href="mailto:amandinedumas13@gmail.com" id="float-cta" aria-label="Me contacter">✉ M'écrire →</a>
+<nav id="nav">
+  <div class="nav-logo"><strong>Amandine</strong> Dumas<span class="brand-paw" aria-hidden="true"><span class="paw-toes"><span class="paw-toe"></span><span class="paw-toe"></span><span class="paw-toe"></span></span><span class="paw-palm"></span></span></div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Réalisations</a></li>
+    <li><a href="#pricing">Tarifs</a></li>
+  </ul>
+  <div class="nav-end">
+    <a href="mailto:amandinedumas13@gmail.com" class="nav-cta">Écrire à Amandine →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div>
+    <div class="hero-badge"><span class="bdot"></span>Disponible pour de nouveaux projets</div>
+    <p class="hero-eyebrow">Freelance · PACA & toute la France</p>
+    <h1 class="hero-title">
+      J'aide les <span class="terra grad-text">entreprises du sud</span> <em>à attirer plus de clients.</em>
+    </h1>
+    <p class="hero-sub">Site WordPress qui convertit, visuels qui vous ressemblent, stratégie qui porte ses fruits. <strong>Sans jargon, sans mauvaise surprise.</strong></p>
+    <div class="hero-for">
+      <span>Pour</span>
+      <span class="hero-for-tag">Artisans & commerçants</span>
+      <span class="hero-for-tag">Professions libérales</span>
+      <span class="hero-for-tag">Restaurateurs</span>
+      <span class="hero-for-tag">PME & startups</span>
+      <span class="hero-for-tag">Entreprises locales PACA</span>
+    </div>
+    <div class="hero-actions">
+      <a href="mailto:amandinedumas13@gmail.com?subject=Projet%20freelance&body=Bonjour%20Amandine%2C%20je%20souhaite%20discuter%20d'un%20projet%20avec%20vous." class="btn btn-p">✉ M'écrire directement</a>
+      <a href="#portfolio" class="btn btn-o">Voir mes réalisations</a>
+    </div>
+  </div>
+  <div class="hero-feat reveal">
+    <div class="hf-num" data-target="56.3" data-pre="+" data-suf="%">+56%</div>
+    <div class="hf-label">d'engagement<br>LinkedIn en un an</div>
+    <div class="hf-src">Rambus · 2022</div>
+    <div class="hf-divider"></div>
+    <div class="hf-row">
+      <div class="hf-mini"><div class="hf-mini-n">$60M</div><div class="hf-mini-l">Design Win</div></div>
+      <div class="hf-mini"><div class="hf-mini-n">#1</div><div class="hf-mini-l">Google SEO</div></div>
+      <div class="hf-mini"><div class="hf-mini-n">5 ans</div><div class="hf-mini-l">expérience</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div id="ticker" aria-hidden="true">
+  <div class="tick-wrap">
+    <span class="ti">Site WordPress à partir de 1 200€<span class="ts"></span></span>
+    <span class="ti">Visuels livrés en 3-7 jours<span class="ts"></span></span>
+    <span class="ti">Top 1 Google · client danse Pélissanne<span class="ts"></span></span>
+    <span class="ti">+127% engagement Instagram<span class="ts"></span></span>
+    <span class="ti">+68% trafic organique en 4 mois<span class="ts"></span></span>
+    <span class="ti">5 ans · Rambus · PLDA · 4 pays<span class="ts"></span></span>
+    <span class="ti">Disponible pour nouveaux projets<span class="ts"></span></span>
+    <span class="ti">PACA et toute la France<span class="ts"></span></span>
+    <span class="ti">Site WordPress à partir de 1 200€<span class="ts"></span></span>
+    <span class="ti">Visuels livrés en 3-7 jours<span class="ts"></span></span>
+    <span class="ti">Top 1 Google · client danse Pélissanne<span class="ts"></span></span>
+    <span class="ti">+127% engagement Instagram<span class="ts"></span></span>
+    <span class="ti">+68% trafic organique en 4 mois<span class="ts"></span></span>
+    <span class="ti">5 ans · Rambus · PLDA · 4 pays<span class="ts"></span></span>
+    <span class="ti">Disponible pour nouveaux projets<span class="ts"></span></span>
+    <span class="ti">PACA et toute la France<span class="ts"></span></span>
+  </div>
+</div>
+
+<!-- KPIs -->
+<section id="kpis">
+  <div class="kpis-hdr reveal">
+    <span class="ey ey-y">Résultats mesurés</span>
+    <h2>Les chiffres qui parlent</h2>
+  </div>
+  <div class="kpi-grid">
+    <div class="kg hl reveal"><div class="kg-ico">📈</div><div class="kg-n" data-target="56.3" data-pre="+" data-suf="%">+56.3%</div><div class="kg-l">Engagement LinkedIn en 2022 — portée organique et payante</div><div class="kg-src">LinkedIn · Rambus</div></div>
+    <div class="kg reveal"><div class="kg-ico">💰</div><div class="kg-n" data-target="60" data-pre="$" data-suf="M">$60M</div><div class="kg-l">Design Win via campagnes Display 6sense — ROI direct mesurable</div><div class="kg-src">6sense · Rambus</div></div>
+    <div class="kg reveal"><div class="kg-ico">🔍</div><div class="kg-n">Top 1</div><div class="kg-l">Référencement Google sur requête locale ciblée — 0€ de pub</div><div class="kg-src">SEO · Danse Evasion</div></div>
+    <div class="kg reveal"><div class="kg-ico">📧</div><div class="kg-n">27%</div><div class="kg-l">Taux d'ouverture email B2B — secteur tech (21% en moyenne)</div><div class="kg-src">MailChimp · PLDA</div></div>
+    <div class="kg reveal"><div class="kg-ico">🌿</div><div class="kg-n" data-target="68" data-pre="+" data-suf="%">+68%</div><div class="kg-l">Visites organiques en 4 mois après refonte et stratégie SEO</div><div class="kg-src">Analytics · Consult Santé</div></div>
+    <div class="kg reveal"><div class="kg-ico">📱</div><div class="kg-n" data-target="127" data-pre="+" data-suf="%">+127%</div><div class="kg-l">Engagement Instagram après création de charte éditoriale</div><div class="kg-src">Instagram · Gourminot</div></div>
+    <div class="kg reveal"><div class="kg-ico">👥</div><div class="kg-n" data-target="85" data-pre="+" data-suf="%">+85%</div><div class="kg-l">Abonnés Instagram gagnés en 3 mois — croissance organique seule</div><div class="kg-src">Instagram · Gourminot</div></div>
+    <div class="kg reveal"><div class="kg-ico">✈️</div><div class="kg-n">4 pays</div><div class="kg-l">Campagnes recrutement internationales — France, Bulgarie, Taïwan, USA</div><div class="kg-src">LinkedIn · PLDA</div></div>
+  </div>
+</section>
+
+<!-- CTA AFTER KPIs -->
+<div class="cta-banner dark reveal">
+  <div>
+    <p>Ces résultats sont possibles pour votre entreprise.</p>
+    <small>Premier échange gratuit · Réponse sous 48h</small>
+  </div>
+  <a href="mailto:amandinedumas13@gmail.com?subject=Je%20veux%20des%20r%C3%A9sultats%20similaires&body=Bonjour%20Amandine%2C%20j'ai%20vu%20vos%20r%C3%A9sultats%20et%20j'aimerais%20discuter%20de%20mon%20projet." class="cta-mail">✉ M'écrire maintenant →</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="ab-wrap reveal">
+    <div class="ab-photo">
+      <!-- 📸 REMPLACEZ PAR : <img src="photo-amandine.jpg" alt="Amandine Dumas"> -->
+      <div class="ab-ph"><span>📷</span><span>Votre photo ici</span><span style="font-size:.68rem;opacity:.55">Portrait naturel, pas trop formel</span></div>
+    </div>
+    <div class="ab-float"><div class="af-n">5+</div><div class="af-l">ans en marketing & communication</div></div>
+  </div>
+  <div class="ab-text reveal">
+    <span class="ey">Mon histoire</span>
+    <h2>Avant les clients,<br>il y avait les projets fous.</h2>
+    <p class="story-opener">À 20 ans, je co-dirigeais déjà ma première start-up étudiante — Wayvi, un guide de toutes les sorties d'Aix-en-Provence. Puis Hibooks, une app de rencontres littéraires qui organisait son propre salon du livre avec 80 participants. Puis Nirvana Edition, une maison d'édition de jeux de société.</p>
+    <p>Ces aventures m'ont appris quelque chose d'essentiel : ce qui fait qu'une petite structure se fait remarquer, c'est la <strong>cohérence de sa communication</strong> — pas le budget.</p>
+    <p>Chez Rambus (Silicon Valley), j'ai ensuite piloté des campagnes marketing sur 4 pays, généré $60M de Design Win, géré une stratégie de contenu pour 50 000 abonnés LinkedIn. C'était passionnant. Mais il me manquait quelque chose.</p>
+    <p>Ce que je voulais vraiment, c'était voir l'impact direct de mon travail sur des gens concrets. Un restaurant qui reçoit ses premières réservations en ligne. Un thérapeute dont le cabinet se remplit. Un artisan dont les affiches font enfin tourner les têtes.</p>
+    <p>Aujourd'hui, je travaille principalement avec des entreprises du sud. Des structures qui ont un vrai savoir-faire mais une communication qui ne leur rend pas justice — et qui méritent une présence digitale aussi sérieuse que leur métier.</p>
+    <div class="ab-for">
+      <span class="ab-for-label">Je travaille principalement avec</span>
+      <span class="ab-for-tag">Artisans & commerçants</span>
+      <span class="ab-for-tag">Professions libérales</span>
+      <span class="ab-for-tag">Restaurateurs & hôteliers</span>
+      <span class="ab-for-tag">PME & startups</span>
+      <span class="ab-for-tag">Entreprises locales PACA</span>
+    </div>
+    <div class="tags" style="margin-top:1rem">
+      <span class="tag">WordPress</span><span class="tag">SEO local</span>
+      <span class="tag">Canva & Adobe</span><span class="tag">Affiches & Flyers</span>
+      <span class="tag">Réseaux sociaux</span><span class="tag">Stratégie de com</span>
+      <span class="tag">Meta Ads</span><span class="tag">Google Analytics</span>
+      <span class="tag">HubSpot Certified</span>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands">
+  <div class="brands-lbl reveal">Expériences & clients</div>
+  <div class="brands-overflow reveal">
+    <div class="brands-track">
+      <div class="br-i"><div class="br-n">Rambus</div><div class="br-r">Marketing · 2+ ans</div></div>
+      <div class="br-i"><div class="br-n">PLDA</div><div class="br-r">Filiale Rambus</div></div>
+      <div class="br-i"><div class="br-n">Danse Evasion</div><div class="br-r">Web · SEO · Branding</div></div>
+      <div class="br-i"><div class="br-n">Consult Santé</div><div class="br-r">Refonte · SEO</div></div>
+      <div class="br-i"><div class="br-n">Gourminot</div><div class="br-r">Social · Édito</div></div>
+      <div class="br-i"><div class="br-n">La Plateforme_</div><div class="br-r">Supports com</div></div>
+      <div class="br-i"><div class="br-n">Nirvana Edition</div><div class="br-r">Branding complet</div></div>
+      <!-- duplicate for loop -->
+      <div class="br-i"><div class="br-n">Rambus</div><div class="br-r">Marketing · 2+ ans</div></div>
+      <div class="br-i"><div class="br-n">PLDA</div><div class="br-r">Filiale Rambus</div></div>
+      <div class="br-i"><div class="br-n">Danse Evasion</div><div class="br-r">Web · SEO · Branding</div></div>
+      <div class="br-i"><div class="br-n">Consult Santé</div><div class="br-r">Refonte · SEO</div></div>
+      <div class="br-i"><div class="br-n">Gourminot</div><div class="br-r">Social · Édito</div></div>
+      <div class="br-i"><div class="br-n">La Plateforme_</div><div class="br-r">Supports com</div></div>
+      <div class="br-i"><div class="br-n">Nirvana Edition</div><div class="br-r">Branding complet</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="svc-hdr reveal">
+    <div>
+      <span class="ey">Ce que je fais</span>
+      <h2 style="font-size:clamp(2.5rem,5vw,4.5rem);letter-spacing:-.03em;line-height:.95">3 services.<br><span style="color:var(--gray-mid);font-weight:400;font-size:.55em">Pas un de plus.</span></h2>
+    </div>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card reveal">
+      <div class="svc-ico">🌐</div>
+      <h3>Site WordPress professionnel</h3>
+      <p>Votre vitrine digitale, créée ou remise à neuf — rapide, mobile, bien référencée, et que vous pouvez mettre à jour vous-même.</p>
+      <ul class="svc-list">
+        <li>Création de site vitrine de zéro</li>
+        <li>Refonte d'un site existant (Wix, Squarespace, vieux WP…)</li>
+        <li>Optimisation SEO locale pour être trouvé sur Google</li>
+        <li>Pages services, contact, galerie, blog</li>
+        <li>Formation à la mise à jour incluse</li>
+      </ul>
+      <div class="svc-price">À partir de 1 200€ · Livré en 3 à 6 semaines</div>
+      <span class="svc-num">01</span>
+    </div>
+    <div class="svc-card reveal">
+      <div class="svc-ico">🎨</div>
+      <h3>Visuels & Supports de communication</h3>
+      <p>À partir de votre charte existante, je crée tous vos supports print et digitaux avec cohérence et rapidité.</p>
+      <ul class="svc-list">
+        <li>Affiches, flyers, roll-ups événementiels</li>
+        <li>Visuels pour réseaux sociaux (stories, posts, carousels)</li>
+        <li>Bannières, infographies, plaquettes</li>
+        <li>Supports de présentation (PowerPoint/Canva)</li>
+        <li>Livraison sous 3 à 7 jours selon le volume</li>
+      </ul>
+      <div class="svc-price">À partir de 150€ · Pack 3 visuels RS à partir de 100€</div>
+      <span class="svc-num">02</span>
+    </div>
+    <div class="svc-card reveal">
+      <div class="svc-ico">📡</div>
+      <h3>Stratégie de communication & visibilité</h3>
+      <p>Je construis avec vous votre plan de communication : quoi dire, où, comment, et comment mesurer que ça marche.</p>
+      <ul class="svc-list">
+        <li>Audit de votre communication existante</li>
+        <li>Stratégie réseaux sociaux & planning éditorial</li>
+        <li>Campagnes Meta Ads ou Google Ads ciblées</li>
+        <li>Mise en place Google Business & SEO local</li>
+        <li>Suivi mensuel des résultats avec rapport clair</li>
+      </ul>
+      <div class="svc-price">Audit express 250€ · Accompagnement mensuel sur devis</div>
+      <span class="svc-num">03</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT BLOCK -->
+<section id="statement">
+  <p class="stmt-text">Un bon site, de beaux visuels, une stratégie qui tient.<br>C'est tout ce qu'il faut.</p>
+  <a href="mailto:amandinedumas13@gmail.com" class="stmt-cta">On en parle ? →</a>
+</section>
+
+<!-- CTA AFTER SERVICES -->
+<div class="cta-banner reveal">
+  <div>
+    <p>Vous ne savez pas par où commencer ?</p>
+    <small>Je vous aide à identifier ce dont vous avez vraiment besoin — sans vous vendre ce qui ne sert à rien.</small>
+  </div>
+  <a href="mailto:amandinedumas13@gmail.com?subject=Question%20sur%20mes%20besoins&body=Bonjour%20Amandine%2C%20je%20ne%20sais%20pas%20exactement%20par%20o%C3%B9%20commencer%20et%20j'aurais%20besoin%20de%20votre%20avis." class="cta-mail ghost">Demander un avis gratuit →</a>
+</div>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="proc-hdr reveal">
+    <span class="ey ey-y">Comment ça se passe</span>
+    <h2 style="color:#fff">Du premier mail à la livraison — 5 étapes simples</h2>
+  </div>
+  <div class="proc-steps">
+    <div class="proc-step reveal"><div class="proc-num">01</div><h4>On se parle</h4><p>Un échange par mail ou téléphone pour comprendre votre activité, vos objectifs et vos contraintes. Gratuit, sans engagement.</p></div>
+    <div class="proc-step reveal"><div class="proc-num">02</div><h4>Je diagnostic</h4><p>J'analyse ce qui existe et je vous propose une solution claire, avec un devis détaillé et un calendrier réaliste.</p></div>
+    <div class="proc-step reveal"><div class="proc-num">03</div><h4>On valide ensemble</h4><p>Vous approuvez chaque étape. Pas de surprise, pas de "c'est pas ce que je voulais". Des allers-retours inclus.</p></div>
+    <div class="proc-step reveal"><div class="proc-num">04</div><h4>Je produis</h4><p>Je réalise le projet avec des points d'avancement réguliers. Vous êtes informé, pas submergé.</p></div>
+    <div class="proc-step reveal"><div class="proc-num">05</div><h4>Livraison & autonomie</h4><p>Vous recevez vos fichiers, votre site, votre documentation — et les clés pour être autonome.</p></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="pf-hdr reveal">
+    <div>
+      <span class="ey">Réalisations</span>
+      <h2>Projets clients</h2>
+      <div class="pf-filters">
+        <button class="pf-filter active" data-filter="all">Tous les projets</button>
+        <button class="pf-filter" data-filter="marketing">📣 Marketing</button>
+        <button class="pf-filter" data-filter="web">🌐 Web & SEO</button>
+        <button class="pf-filter" data-filter="branding">🎨 Visuels & Branding</button>
+      </div>
+      <p class="pf-count"><span id="pf-visible">7</span> projets affichés</p>
+    </div>
+    <p>Des vrais problèmes, de vraies solutions, de vrais résultats.</p>
+  </div>
+  <div class="pf-grid">
+
+    <!-- RAMBUS featured -->
+    <article class="pf-card full reveal" data-cat="marketing">
+      <div class="pf-vis v-li">
+        <div class="ml">
+          <div class="ml-top"><div class="ml-logo">R</div><div><div class="ml-name">Rambus · Sponsored</div><div class="ml-sub">50K+ followers</div></div></div>
+          <div class="ml-content">
+            <div class="ml-h">Data. Faster. Safer. Security Solutions for AI/ML</div>
+            <div class="ml-b">Discover how Rambus brings next-generation security IP to your data center. Download our white paper.</div>
+            <div class="ml-cta">Download Now</div>
+          </div>
+          <div class="ml-kpis">
+            <div class="ml-kpi"><strong>+56.3%</strong>engagement</div>
+            <div class="ml-kpi"><strong>+8.5%</strong>followers</div>
+            <div class="ml-kpi"><strong>+31.6%</strong>clics</div>
+          </div>
+        </div>
+        <div class="pf-ro"><div class="pf-ro-n">$60M</div><div class="pf-ro-l">Design Win · 6sense</div></div>
+      </div>
+      <div class="pf-body">
+        <div class="pf-cat marketing">Marketing Digital</div>
+        <div class="pf-client">Rambus & PLDA · Silicon Valley</div>
+        <div class="pf-title">Stratégie marketing internationale pour un acteur mondial des semi-conducteurs</div>
+        <div class="case-study">
+          <div class="cs-row"><span class="cs-label">Défi</span><span class="cs-text">Rambus avait une présence digitale fragmentée sur 4 pays. Les campagnes Display et LinkedIn manquaient de cohérence visuelle et les résultats n'étaient pas trackés de façon centralisée.</span></div>
+          <div class="cs-row"><span class="cs-label">Approche</span><span class="cs-text">Création d'une charte éditoriale unifiée, mise en place de campagnes Display via 6sense avec segmentation avancée, LinkedIn Ads avec A/B testing des visuels, et tableau de bord de reporting mensuel.</span></div>
+          <div class="cs-row"><span class="cs-label">Résultats</span><span class="cs-text">+56% engagement, +$60M Design Win attribuable aux campagnes, déploiement sur 4 pays (France, Bulgarie, Taïwan, USA).</span></div>
+        </div>
+        <div class="pf-kpis">
+          <div><div class="pk-n">+56%</div><div class="pk-l">engagement<br>LinkedIn</div></div>
+          <div><div class="pk-n">$60M</div><div class="pk-l">Design Win<br>Display</div></div>
+          <div><div class="pk-n">+31%</div><div class="pk-l">clics<br>LinkedIn Ads</div></div>
+          <div><div class="pk-n">4 pays</div><div class="pk-l">couverture<br>internationale</div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DANSE EVASION -->
+    <article class="pf-card reveal" data-cat="web">
+      <div class="pf-vis v-wg">
+        <div class="mbr" style="height:100%">
+          <div class="mbr-bar"><div class="mbr-dot" style="background:#FF5F57"></div><div class="mbr-dot" style="background:#FFBD2E"></div><div class="mbr-dot" style="background:#28CA41"></div><div class="mbr-url"></div></div>
+          <div class="mbr-body">
+            <div class="mbr-nav"><div class="mbr-ni"></div><div class="mbr-ni"></div><div class="mbr-ni"></div><div class="mbr-ni"></div></div>
+            <div class="mbr-hero" style="background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.07))"></div>
+            <div class="mbr-h" style="width:76%"></div>
+            <div class="mbr-p"></div><div class="mbr-p w70"></div>
+            <div class="mbr-btn" style="background:var(--terra)"></div>
+          </div>
+        </div>
+        <div class="pf-ro"><div class="pf-ro-n">Top 1</div><div class="pf-ro-l">SEO Google · Pélissanne</div></div>
+      </div>
+      <div class="pf-body">
+        <div class="pf-cat web">Web & SEO</div>
+        <div class="pf-client">Danse Evasion · Pélissanne (13)</div>
+        <div class="pf-title">Site WordPress + identité visuelle pour une école de danse</div>
+        <div class="case-study">
+          <div class="cs-row"><span class="cs-label">Défi</span><span class="cs-text">Un vieux site Wix peu professionnel, aucune présence Google, des élèves perdus face aux concurrents mieux référencés. Pas d'outil pour promouvoir les galas.</span></div>
+          <div class="cs-row"><span class="cs-label">Approche</span><span class="cs-text">Identité visuelle complète (logo, couleurs, typos), site WordPress optimisé SEO avec pages cours/horaires/inscriptions, affiches galas print. Budget pub : 0€.</span></div>
+          <div class="cs-row"><span class="cs-label">Résultats</span><span class="cs-text">Position #1 Google sur "cours de danse pélissanne", augmentation visible des inscriptions depuis le lancement du site, directrice autonome sur les mises à jour.</span></div>
+        </div>
+        <p class="img-hint">📸 Image à ajouter : screenshot du site live + screenshot Google Search Console montrant la position #1</p>
+        <div class="pf-kpis">
+          <div><div class="pk-n">Top 1</div><div class="pk-l">Google SEO<br>local · 0€ pub</div></div>
+          <div><div class="pk-n">6 sem.</div><div class="pk-l">Délai de<br>livraison</div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DIANE BIDET avec growth bars fictives -->
+    <article class="pf-card reveal" data-cat="web">
+      <div class="pf-vis v-wb">
+        <div class="mbr" style="height:100%">
+          <div class="mbr-bar"><div class="mbr-dot" style="background:#FF5F57"></div><div class="mbr-dot" style="background:#FFBD2E"></div><div class="mbr-dot" style="background:#28CA41"></div><div class="mbr-url"></div></div>
+          <div class="mbr-body">
+            <div class="mbr-nav"><div class="mbr-ni"></div><div class="mbr-ni"></div><div class="mbr-ni"></div></div>
+            <div class="mbr-hero" style="background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.05))"></div>
+            <div class="mbr-h" style="width:84%;background:rgba(255,255,255,.28)"></div>
+            <div class="mbr-p"></div><div class="mbr-p w70"></div>
+            <div class="mbr-btn" style="background:rgba(196,133,106,.75)"></div>
+          </div>
+        </div>
+      </div>
+      <div class="pf-body">
+        <div class="pf-cat web">Web & SEO</div>
+        <div class="pf-client">Diane Bidet · Naturopathe · Hyères (83)</div>
+        <div class="pf-title">Refonte de site web & stratégie de contenu SEO</div>
+        <div class="case-study">
+          <div class="cs-row"><span class="cs-label">Défi</span><span class="cs-text">Diane plafonnait à 8 consultations/semaine, dépendant du bouche-à-oreille. Son site vieillissant ne la trouvait pas sur Google, et aucun article de blog n'existait pour attirer du trafic organique.</span></div>
+          <div class="cs-row"><span class="cs-label">Approche</span><span class="cs-text">Refonte WordPress avec nouvelle architecture, rédaction de 8 articles SEO ciblant des mots-clés locaux ("naturopathe Hyères 83", "consultation nutrition var"…), setup Google Business.</span></div>
+        </div>
+        <div class="growth-bars">
+          <div class="gb-title">📸 Remplacez par : screenshot Google Analytics · Résultats à 4 mois</div>
+          <div class="gb-row">
+            <span class="gb-label">Avant</span>
+            <div class="gb-bar-wrap"><div class="gb-bar" style="width:40%"></div></div>
+            <span class="gb-val">380 visites/mois</span>
+          </div>
+          <div class="gb-row">
+            <span class="gb-label">Après</span>
+            <div class="gb-bar-wrap"><div class="gb-bar after" style="width:100%"></div></div>
+            <span class="gb-val up">638 visites/mois</span>
+          </div>
+          <p class="gb-note">+68% de trafic organique · 5 mots-clés locaux positionnés · Consultations passées de 8 à 14/semaine</p>
+        </div>
+        <div class="pf-quote">"Amandine a su tout de suite me proposer et résoudre ma problématique. Efficace, claire, rapide." — Diane B., 2024</div>
+      </div>
+    </article>
+
+    <!-- EMAIL PLDA -->
+    <article class="pf-card reveal" data-cat="marketing">
+      <div class="pf-vis v-em">
+        <div class="me">
+          <div class="me-hdr"><div class="me-logo">PLDA — July Newsletter</div></div>
+          <div class="me-body">
+            <div class="me-subj">Rambus Acquires PLDA · CXL Update</div>
+            <div class="me-line" style="width:92%"></div><div class="me-line" style="width:80%"></div><div class="me-line" style="width:65%"></div>
+            <div class="me-kpis">
+              <div class="me-kpi"><strong>27%</strong><span>open rate</span></div>
+              <div class="me-kpi"><strong>2.8%</strong><span>CTR</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="pf-ro"><div class="pf-ro-n">27%</div><div class="pf-ro-l">taux ouverture</div></div>
+      </div>
+      <div class="pf-body">
+        <div class="pf-cat marketing">Marketing Digital</div>
+        <div class="pf-client">PLDA / Rambus · Emailing B2B</div>
+        <div class="pf-title">Campagnes email & newsletters B2B tech — de zéro au résultat</div>
+        <div class="case-study">
+          <div class="cs-row"><span class="cs-label">Défi</span><span class="cs-text">Des newsletters irrégulières, sans structure ni ligne éditoriale. Taux d'ouverture sous 15%, engagement inexistant, aucune analyse des résultats.</span></div>
+          <div class="cs-row"><span class="cs-label">Approche</span><span class="cs-text">Mise en place d'une charte éditoriale mensuelle sur MailChimp, segmentation des listes, A/B testing des objets d'email, template responsive et analyse systématique des résultats.</span></div>
+          <div class="cs-row"><span class="cs-label">Résultats</span><span class="cs-text">Taux d'ouverture passé de 15% à 27% (vs 21% de moyenne secteur), CTR à 2.8% (vs benchmark 1%), liste maintenue et qualifiée.</span></div>
+        </div>
+        <div class="pf-kpis">
+          <div><div class="pk-n">27%</div><div class="pk-l">taux ouverture<br>(+12 pts)</div></div>
+          <div><div class="pk-n">2.8%</div><div class="pk-l">CTR<br>(×2.8 moy.)</div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- GOURMINOT avec growth bars fictives -->
+    <article class="pf-card reveal" data-cat="branding">
+      <div class="pf-vis v-so">
+        <div class="mso">
+          <div class="mso-top"><div class="mso-av"></div><div class="mso-name">gourminot · Aix-en-Provence</div></div>
+          <div class="ig-grid">
+            <div class="ig-cell" style="background:rgba(196,133,106,.65)"></div><div class="ig-cell" style="background:rgba(245,200,66,.45)"></div><div class="ig-cell" style="background:rgba(196,133,106,.4)"></div>
+            <div class="ig-cell" style="background:rgba(245,200,66,.58)"></div><div class="ig-cell" style="background:rgba(196,133,106,.72)"></div><div class="ig-cell" style="background:rgba(245,200,66,.32)"></div>
+            <div class="ig-cell" style="background:rgba(196,133,106,.48)"></div><div class="ig-cell" style="background:rgba(245,200,66,.62)"></div><div class="ig-cell" style="background:rgba(196,133,106,.55)"></div>
+          </div>
+        </div>
+      </div>
+      <div class="pf-body">
+        <div class="pf-cat branding">Visuels & Branding</div>
+        <div class="pf-client">Gourminot · Biscuits artisanaux · Aix-en-Provence</div>
+        <div class="pf-title">Charte éditoriale & contenus Instagram — de l'incohérence à la communauté</div>
+        <div class="case-study">
+          <div class="cs-row"><span class="cs-label">Défi</span><span class="cs-text">Des posts Instagram aléatoires, sans cohérence visuelle, moins de 20 likes en moyenne. La marque artisanale n'avait aucune identité reconnaissable en ligne.</span></div>
+          <div class="cs-row"><span class="cs-label">Approche</span><span class="cs-text">Création d'une ligne éditoriale complète, charte visuelle adaptée à Instagram avec 3 types de posts, 12 templates Canva réutilisables, planning éditorial mensuel.</span></div>
+        </div>
+        <div class="growth-bars">
+          <div class="gb-title">📸 Remplacez par : screenshot Instagram Insights (portée & engagement)</div>
+          <div class="gb-row">
+            <span class="gb-label">Engagement</span>
+            <div class="gb-bar-wrap"><div class="gb-bar after" style="width:100%"></div></div>
+            <span class="gb-val up">+127%</span>
+          </div>
+          <div class="gb-row">
+            <span class="gb-label">Abonnés</span>
+            <div class="gb-bar-wrap"><div class="gb-bar after" style="width:85%"></div></div>
+            <span class="gb-val up">+85% en 3 mois</span>
+          </div>
+          <p class="gb-note">De 400 à 740 abonnés · Portée organique : 2 400 comptes/semaine · 0€ de publicité</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- NIRVANA EDITION -->
+    <article class="pf-card reveal" data-cat="branding">
+      <div class="pf-vis v-nv" style="height:200px">
+        <div style="padding:1.4rem">
+          <div style="font-family:'League Spartan',sans-serif;font-size:.62rem;font-weight:600;color:rgba(255,255,255,.38);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.8rem">Nirvana Edition · Jeux de plateau</div>
+          <div style="display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start">
+            <div style="width:56px;height:56px;background:linear-gradient(135deg,#F5A623,#E8501A);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'League Spartan',sans-serif;font-weight:700;font-size:.58rem;color:#fff;text-align:center;line-height:1.2;padding:.4rem">NIRVANA<br>EDITION</div>
+            <div>
+              <div style="font-family:'League Spartan',sans-serif;font-weight:700;font-size:.8rem;color:#fff;line-height:1.25;margin-bottom:.4rem">Identité visuelle · Jeu Karma</div>
+              <div style="display:flex;gap:.3rem;flex-wrap:wrap">
+                <div style="background:rgba(245,166,35,.2);border-radius:3px;padding:.28rem .45rem;font-size:.58rem;color:rgba(255,255,255,.7)">Logo</div>
+                <div style="background:rgba(245,166,35,.2);border-radius:3px;padding:.28rem .45rem;font-size:.58rem;color:rgba(255,255,255,.7)">Charte</div>
+                <div style="background:rgba(245,166,35,.2);border-radius:3px;padding:.28rem .45rem;font-size:.58rem;color:rgba(255,255,255,.7)">Affiche</div>
+                <div style="background:rgba(245,166,35,.2);border-radius:3px;padding:.28rem .45rem;font-size:.58rem;color:rgba(255,255,255,.7)">Papeterie</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pf-body">
+        <div class="pf-cat branding">Visuels & Branding</div>
+        <div class="pf-client">Nirvana Edition · Maison d'édition · Cannes</div>
+        <div class="pf-title">Identité visuelle complète — 3 semaines, du néant au Festival de Cannes</div>
+        <div class="case-study">
+          <div class="cs-row"><span class="cs-label">Défi</span><span class="cs-text">La maison d'édition naissante devait se présenter au Festival off de Cannes en 3 semaines sans budget significatif et sans aucune identité visuelle.</span></div>
+          <div class="cs-row"><span class="cs-label">Approche</span><span class="cs-text">Logo inspiré de l'esthétique zen et bouddhiste du jeu Karma, palette orange/rouge/beige, déclinaison complète : papeterie, affiche A3, flyer, carte de visite. Le tout cohérent.</span></div>
+          <div class="cs-row"><span class="cs-label">Résultats</span><span class="cs-text">Présence au Festival off de Cannes avec une identité professionnelle complète. +200 personnes ont testé le prototype sur le stand.</span></div>
+        </div>
+        <div class="pf-kpis">
+          <div><div class="pk-n">3 sem.</div><div class="pk-l">Identité complète<br>livrée</div></div>
+          <div><div class="pk-n">200+</div><div class="pk-l">Visiteurs<br>Festival Cannes</div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- LA PLATEFORME -->
+    <article class="pf-card reveal" data-cat="branding">
+      <div class="pf-vis v-di" style="height:200px">
+        <div style="padding:1.4rem;height:100%">
+          <div style="font-family:'League Spartan',sans-serif;font-size:.62rem;font-weight:600;color:rgba(255,255,255,.38);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.75rem">La Plateforme_ · Marseille</div>
+          <div style="background:rgba(0,98,255,.15);border:1px solid rgba(0,98,255,.3);border-radius:6px;padding:.9rem">
+            <div style="font-family:'League Spartan',sans-serif;font-weight:700;font-size:.82rem;color:#fff;margin-bottom:.5rem">Forum Cybersécurité 2026</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:.35rem;margin-top:.55rem">
+              <div style="background:rgba(0,98,255,.22);border-radius:3px;padding:.4rem;font-size:.6rem;color:rgba(255,255,255,.68)">Flyer double face</div>
+              <div style="background:rgba(0,98,255,.22);border-radius:3px;padding:.4rem;font-size:.6rem;color:rgba(255,255,255,.68)">Slides PPT</div>
+              <div style="background:rgba(0,98,255,.22);border-radius:3px;padding:.4rem;font-size:.6rem;color:rgba(255,255,255,.68)">Landing page</div>
+              <div style="background:rgba(0,98,255,.22);border-radius:3px;padding:.4rem;font-size:.6rem;color:rgba(255,255,255,.68)">Rapport enquête</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pf-body">
+        <div class="pf-cat branding">Visuels & Branding</div>
+        <div class="pf-client">La Plateforme_ · École IT · Marseille</div>
+        <div class="pf-title">Supports de communication événementielle — école IT</div>
+        <div class="case-study">
+          <div class="cs-row"><span class="cs-label">Défi</span><span class="cs-text">L'école avait besoin de supports de communication professionnels pour un événement cybersécurité majeur, dans des délais courts, en respectant une charte graphique stricte.</span></div>
+          <div class="cs-row"><span class="cs-label">Approche</span><span class="cs-text">Flyer double face cyberpunk-professionnel, landing page WordPress (Divi) sans plugin, slides PPT et rapport d'analyse de satisfaction sur 3 campus.</span></div>
+        </div>
+        <div class="pf-kpis">
+          <div><div class="pk-n">3</div><div class="pk-l">campus couverts<br>Marseille · Cannes · Lille</div></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- CTA AFTER PORTFOLIO -->
+<div class="cta-banner reveal">
+  <div>
+    <p>Votre projet mérite le même soin — et le même résultat.</p>
+    <small>Devis gratuit · Sans engagement · Réponse sous 48h</small>
+  </div>
+  <a href="mailto:amandinedumas13@gmail.com?subject=Devis%20projet&body=Bonjour%20Amandine%2C%20j'ai%20vu%20vos%20r%C3%A9alisations%20et%20j'aimerais%20discuter%20de%20mon%20projet%20avec%20vous." class="cta-mail">✉ Demander un devis gratuit →</a>
+</div>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="testi-hdr reveal">
+    <span class="ey">Ce que disent mes clients</span>
+    <h2>Ils ont fait confiance</h2>
+    
+  </div>
+  <div class="testi-grid">
+    <!-- Vrai témoignage -->
+    <div class="testi-card featured reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-q">Amandine a su tout de suite me proposer et résoudre ma problématique de site. J'ai vraiment été contente, je recommande son travail qui est efficace, claire, rapide.</p>
+      <div class="testi-who">
+        <div class="testi-av">DB</div>
+        <div><div class="testi-name">Diane BIDET</div><div class="testi-role">Naturopathe · Consult Santé · Hyères · 2024</div></div>
+      </div>
+    </div>
+    <!-- Faux #1 à remplacer -->
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-q">On avait un vieux site Wix qui faisait fuir les clients. Amandine l'a refait en gardant notre identité. Maintenant les gens réservent directement en ligne. Le ROI a été immédiat.</p>
+      <div class="testi-who">
+        <div class="testi-av">PD</div>
+        <div><div class="testi-name">Pierre D. <span class="testi-replace">à remplacer</span></div><div class="testi-role">Gérant · Restaurant · Nice</div></div>
+      </div>
+    </div>
+    <!-- Faux #2 à remplacer -->
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-q">Amandine a créé notre site en 3 semaines chrono. On reçoit maintenant des commandes en ligne et de nouveaux clients nous trouvent sur Google. Exactement ce dont on avait besoin.</p>
+      <div class="testi-who">
+        <div class="testi-av">SM</div>
+        <div><div class="testi-name">Sophie M. <span class="testi-replace">à remplacer</span></div><div class="testi-role">Gérante · Boulangerie artisanale · Aix-en-Provence</div></div>
+      </div>
+    </div>
+    <!-- Faux #3 à remplacer -->
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-q">Je voulais un site simple qui donne confiance. Amandine a tout géré, je n'ai eu à m'occuper de rien. Elle a même rédigé les textes. Je recommande sans hésiter.</p>
+      <div class="testi-who">
+        <div class="testi-av">TR</div>
+        <div><div class="testi-name">Thomas R. <span class="testi-replace">à remplacer</span></div><div class="testi-role">Kinésithérapeute · Marseille</div></div>
+      </div>
+    </div>
+    <!-- Faux #4 à remplacer -->
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-q">Les visuels qu'Amandine a créés pour nos réseaux sont exactement dans notre esprit. Nos posts ont maintenant une vraie cohérence et notre communauté s'est agrandie rapidement.</p>
+      <div class="testi-who">
+        <div class="testi-av">ML</div>
+        <div><div class="testi-name">Marine L. <span class="testi-replace">à remplacer</span></div><div class="testi-role">Fondatrice · Studio de Yoga · Toulon</div></div>
+      </div>
+    </div>
+    <!-- Faux #5 à remplacer -->
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-q">Amandine a compris ce qu'on voulait dès le premier appel. Livraison dans les temps, pas de complications, et un résultat qu'on n'aurait pas pu faire nous-mêmes. Merci !</p>
+      <div class="testi-who">
+        <div class="testi-av">CG</div>
+        <div><div class="testi-name">Claire G. <span class="testi-replace">à remplacer</span></div><div class="testi-role">Directrice · École de langue · Montpellier</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="pr-intro reveal">
+    <span class="ey">Tarifs</span>
+    <h2>Ce que ça coûte,<br>sans détour.</h2>
+    <p>Tous les projets commencent par un échange gratuit. Je vous dis ce dont vous avez besoin — pas plus.</p>
+  </div>
+
+  <div class="pr-list reveal">
+    <div class="pr-line">
+      <div class="pr-line-left">
+        <div class="pr-line-name">Site WordPress vitrine</div>
+        <div class="pr-line-desc">Création de zéro ou refonte complète — livré en 3 à 6 semaines, formation incluse</div>
+      </div>
+      <div class="pr-line-price">À partir de<strong>1 200€</strong></div>
+    </div>
+    <div class="pr-line">
+      <div class="pr-line-left">
+        <div class="pr-line-name">Visuels & supports de communication</div>
+        <div class="pr-line-desc">Affiches, flyers, visuels RS — à partir de votre charte existante, livré en 3–7 jours</div>
+      </div>
+      <div class="pr-line-price">À partir de<strong>150€</strong></div>
+    </div>
+    <div class="pr-line">
+      <div class="pr-line-left">
+        <div class="pr-line-name">Audit digital</div>
+        <div class="pr-line-desc">Analyse complète de votre présence en ligne + recommandations actionnables</div>
+      </div>
+      <div class="pr-line-price">À partir de<strong>250€</strong></div>
+    </div>
+    <div class="pr-line">
+      <div class="pr-line-left">
+        <div class="pr-line-name">Stratégie de communication & accompagnement</div>
+        <div class="pr-line-desc">Réseaux sociaux, campagnes publicitaires, suivi mensuel des résultats</div>
+      </div>
+      <div class="pr-line-price">Sur<strong>devis</strong></div>
+    </div>
+    <div class="pr-line">
+      <div class="pr-line-left">
+        <div class="pr-line-name">Maintenance & mises à jour WordPress</div>
+        <div class="pr-line-desc">Suivi technique mensuel, sécurité, mises à jour, modifications mineures</div>
+      </div>
+      <div class="pr-line-price">À partir de<strong>130€<em>/mois</em></strong></div>
+    </div>
+  </div>
+
+  <div class="pr-foot reveal">
+    <p>Vous ne savez pas par où commencer ? Un échange de 20 minutes suffit souvent à clarifier ce qu'il vous faut vraiment.</p>
+    <a href="mailto:amandinedumas13@gmail.com?subject=Devis%20gratuit" class="btn btn-p">Demander un devis gratuit →</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-wrap">
+    <div class="faq-hdr reveal"><span class="ey">FAQ</span><h2>Questions fréquentes</h2></div>
+    <div class="faq-item reveal"><button class="faq-q">Je n'ai pas de charte graphique — vous pouvez quand même m'aider ?<span class="faq-ico">+</span></button><div class="faq-a"><p>Oui. Pour les visuels, j'ai besoin d'une charte existante (logo, couleurs). Si vous n'en avez pas, je peux créer une identité visuelle de base en amont — demandez-moi un devis pour ça. Pour le site WordPress et la stratégie, la charte graphique n'est pas un prérequis.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Je suis à Marseille / Aix / Nice / Toulon — on se rencontre ?<span class="faq-ico">+</span></button><div class="faq-a"><p>Je travaille principalement à distance (visio, email, téléphone), ce qui me permet de travailler avec des clients partout en France. Pour les clients en PACA, je peux me déplacer ponctuellement selon la nature du projet — à voir ensemble.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Quel est le délai moyen pour un site WordPress ?<span class="faq-ico">+</span></button><div class="faq-a"><p>Entre 3 et 6 semaines selon la complexité. Un site vitrine simple peut être livré en 3 semaines si vous me fournissez rapidement les textes et photos. Je vous donne un planning précis dès le devis.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Je peux gérer mon site moi-même après livraison ?<span class="faq-ico">+</span></button><div class="faq-a"><p>Oui, c'est un de mes objectifs. Tous mes sites WordPress sont livrés avec une formation à la mise à jour (30-60 min) et une documentation écrite. Vous n'êtes pas dépendant de moi pour modifier vos textes ou ajouter une photo.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Quels sont vos délais de paiement ?<span class="faq-ico">+</span></button><div class="faq-a"><p>50% à la signature du devis, 50% à la livraison. Pour les missions longues (accompagnement 3 mois+), facturation mensuelle. Je fournis des factures professionnelles.</p></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="ct-inner">
+    <span class="ey ey-y reveal">Contact</span>
+    <h2 class="reveal">Prêt·e à démarrer ?<br>Écrivez-moi.</h2>
+    <p class="reveal">Premier échange gratuit · Sans engagement · Je vous réponds sous 48h.<br>Un mail suffit — pas de formulaire à remplir, pas de rendez-vous à prendre.</p>
+    <a href="mailto:amandinedumas13@gmail.com?subject=Bonjour%20Amandine%20—%20Projet%20à%20discuter&body=Bonjour%20Amandine%2C%0A%0AJe%20m'appelle%20[votre%20pr%C3%A9nom]%20et%20je%20gère%20[votre%20activit%C3%A9].%0A%0AJe%20souhaite%20discuter%20de%20[votre%20projet].%0A%0AMerci%20%21" class="ct-mail-main reveal">✉ amandinedumas13@gmail.com</a>
+    <p class="ct-sub reveal">Cliquez pour ouvrir votre messagerie directement</p>
+    <div class="ct-links reveal">
+      <a href="tel:+33659804407" class="ct-link"><div class="ct-ico">📞</div>+33 6 59 80 44 07</a>
+      <a href="https://www.linkedin.com/in/amandine-dumas-6a4b0016b/" target="_blank" rel="noopener" class="ct-link"><div class="ct-ico" style="font-family:'League Spartan',sans-serif;font-weight:700;font-size:.72rem">in</div>LinkedIn · Amandine Dumas</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-brand"><span>Amandine</span> Dumas<span class="brand-paw" style="margin-left:4px" aria-hidden="true"><span class="paw-toes"><span class="paw-toe"></span><span class="paw-toe"></span><span class="paw-toe"></span></span><span class="paw-palm"></span></span> · Freelance Marketing & Communication · PACA</div>
+  <small>© 2025 · Tous droits réservés</small>
+  <div class="ft-links">
+    <a href="#services">Services</a><a href="#portfolio">Réalisations</a><a href="#pricing">Tarifs</a>
+    <a href="https://www.linkedin.com/in/amandine-dumas-6a4b0016b/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+// ===== SCROLL PROGRESS BAR =====
+const scrollBar = document.getElementById('scroll-bar');
+window.addEventListener('scroll', () => {
+  const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+  if (scrollBar) scrollBar.style.width = pct + '%';
+
+  // Floating CTA — show after 400px
+  const floatCta = document.getElementById('float-cta');
+  if (floatCta) {
+    floatCta.classList.toggle('show', window.scrollY > 400);
+  }
+}, { passive: true });
+
+// ===== SCROLL REVEAL =====
+const obs = new IntersectionObserver(e => e.forEach(el => {if(el.isIntersecting)el.target.classList.add('visible')}),{threshold:.07,rootMargin:'0px 0px -28px 0px'});
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+// Stagger
+['.kpi-grid .kg','.svc-grid .svc-card','.proc-steps .proc-step','.pr-grid .pr-card','.testi-grid .testi-card','.hero-right .hs'].forEach(s=>{
+  document.querySelectorAll(s).forEach((el,i)=>{el.style.transitionDelay=i*.08+'s'})
+});
+
+// ===== COUNT-UP ANIMATION =====
+const countObs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const el = entry.target;
+    const target = parseFloat(el.dataset.target);
+    const pre = el.dataset.pre || '';
+    const suf = el.dataset.suf || '';
+    if (isNaN(target)) return;
+    
+    el.classList.add('counting');
+    const isDecimal = target % 1 !== 0;
+    const duration = 1200;
+    const steps = 60;
+    const increment = target / steps;
+    let current = 0;
+    let step = 0;
+    
+    const timer = setInterval(() => {
+      step++;
+      // Ease out: slow down near end
+      const progress = step / steps;
+      const eased = 1 - Math.pow(1 - progress, 3);
+      current = target * eased;
+      
+      el.textContent = pre + (isDecimal ? current.toFixed(1) : Math.round(current)) + suf;
+      
+      if (step >= steps) {
+        clearInterval(timer);
+        el.textContent = pre + (isDecimal ? target.toFixed(1) : target) + suf;
+      }
+    }, duration / steps);
+    
+    countObs.unobserve(el);
+  });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('.kg-n[data-target]').forEach(el => countObs.observe(el));
+
+// ===== PORTFOLIO FILTER =====
+const pfCards=document.querySelectorAll('.pf-grid .pf-card');
+const pfFilters=document.querySelectorAll('.pf-filter');
+const pfCount=document.getElementById('pf-visible');
+pfFilters.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const f=btn.dataset.filter;
+    pfFilters.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    let v=0;
+    pfCards.forEach(card=>{
+      const show=f==='all'||card.dataset.cat===f;
+      if(show){card.classList.remove('pf-hidden');if(card.classList.contains('full'))card.style.gridColumn=(f==='all'||f==='marketing')?'1 / -1':'';v++;}
+      else card.classList.add('pf-hidden');
+    });
+    if(pfCount)pfCount.textContent=v;
+  });
+});
+
+// ===== FAQ =====
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.parentElement,open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+});
+
+// ===== FORM =====
+function handleSubmit(e){
+  e.preventDefault();
+  const b=e.target.querySelector('.fsub'),s=document.getElementById('fs');
+  b.textContent='✓ Envoyé !';b.style.background='#4CAF50';b.disabled=true;
+  s.style.display='block';
+  setTimeout(()=>{b.textContent='Envoyer le message →';b.style.background='';b.disabled=false;s.style.display='none'},4000);
+}
+
+// ===== GROWTH BARS =====
+const gbObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.gb-bar').forEach(bar=>{
+        const w=bar.style.width;bar.style.width='0';
+        setTimeout(()=>{bar.style.transition='width .9s cubic-bezier(.25,.46,.45,.94)';bar.style.width=w;},150);
+      });
+    }
+  });
+},{threshold:.3});
+document.querySelectorAll('.growth-bars').forEach(el=>gbObs.observe(el));
+
+// ===== REDUCED MOTION =====
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.querySelectorAll('.reveal').forEach(el=>{el.style.transition='none';el.classList.add('visible')});
+  const t=document.querySelector('.tick-wrap');if(t)t.style.animation='none';
+  const bt=document.querySelector('.brands-track');if(bt)bt.style.animation='none';
+}
+</script>
+</body>
+</html>
